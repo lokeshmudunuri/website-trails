@@ -6789,7 +6789,14 @@ svg {
   }
 
   .box-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .box-tray-wrap,
+  .box-picker,
+  .box-ticket {
+    min-width: 0;
+    max-width: 100%;
   }
 
   .box-tray-wrap {
@@ -6820,7 +6827,7 @@ svg {
   }
 
   .story-section {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .story-media {
@@ -7763,7 +7770,48 @@ svg {
   }
 
   .box-tray {
-    max-width: 320px;
+    max-width: min(320px, 100%);
+  }
+
+  .icon-btn {
+    min-width: 36px;
+    min-height: 36px;
+  }
+
+  .nav-shell {
+    gap: 0.45rem;
+  }
+
+  .nav-actions {
+    gap: 0.25rem;
+  }
+
+  .brand-text span {
+    font-size: 0.36rem;
+    letter-spacing: 0.14em;
+  }
+
+  .hero-dot {
+    position: relative;
+  }
+
+  .hero-dot::after {
+    content: "";
+    position: absolute;
+    inset: -14px -7px;
+  }
+
+  .tab,
+  .shop-chip,
+  .book-chip {
+    min-height: 36px;
+  }
+
+  .cart-drawer,
+  .mobile-menu,
+  .shop-sheet,
+  .checkout-modal {
+    padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
   }
 
   .tray-center strong {

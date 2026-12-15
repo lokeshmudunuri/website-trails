@@ -61,9 +61,13 @@ jobs:
 
             const cssPath = path.join(outDir, "css", "styles.css");
             let css = fs.readFileSync(cssPath, "utf8");
-            css = css.replaceAll("url(/assets/", `url(${base}/assets/`)
+            css = css
+              .replaceAll("url(/assets/", `url(${base}/assets/`)
               .replaceAll("url(\"/assets/", `url("${base}/assets/`)
-              .replaceAll("url(\x27/assets/", `url(\x27${base}/assets/`);
+              .replaceAll("url(\x27/assets/", `url(\x27${base}/assets/`)
+              .replaceAll("url(/fonts/", `url(${base}/fonts/`)
+              .replaceAll("url(\"/fonts/", `url("${base}/fonts/`)
+              .replaceAll("url(\x27/fonts/", `url(\x27${base}/fonts/`);
             fs.writeFileSync(cssPath, css);
 
             const jsPath = path.join(outDir, "js", "app.js");

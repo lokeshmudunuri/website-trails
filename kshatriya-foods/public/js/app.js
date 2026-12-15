@@ -455,7 +455,10 @@
 
   let cartSyncTimer = null;
 
+  const IS_STATIC_HOST = window.location.hostname.endsWith("github.io");
+
   function pushCartToBackend() {
+    if (IS_STATIC_HOST) return Promise.resolve(null);
     const sessionId = getSessionId();
     return fetch("/api/cart", {
       method: "POST",
@@ -3396,28 +3399,30 @@
       state.coupon = storage.get(STORAGE.coupon, "") || "";
 
       hydrateCart();
-      try {
-        const sessionId = getSessionId();
-        const cartRes = await fetch(`/api/cart?sessionId=${encodeURIComponent(sessionId)}`, {
-          headers: { Accept: "application/json", "X-Session-Id": sessionId },
-        });
-        const cartData = await cartRes.json().catch(() => ({}));
-        if (cartRes.ok && cartData.ok) {
-          const hasServer = (cartData.cart && cartData.cart.length) || (cartData.box && cartData.box.length);
-          if (hasServer) {
-            state.cart = cartData.cart || [];
-            state.box = sanitizeBoxList(cartData.box || []);
-            if (cartData.couponCode) state.coupon = cartData.couponCode;
-            if (cartData.pincode) state.pincode = cartData.pincode;
-            storage.set(STORAGE.cart, state.cart);
-            storage.set(STORAGE.box, state.box);
-            storage.set(STORAGE.coupon, state.coupon);
-          } else if (state.cart.length || state.box.length) {
-            pushCartToBackend();
+      if (!IS_STATIC_HOST) {
+        try {
+          const sessionId = getSessionId();
+          const cartRes = await fetch(`/api/cart?sessionId=${encodeURIComponent(sessionId)}`, {
+            headers: { Accept: "application/json", "X-Session-Id": sessionId },
+          });
+          const cartData = await cartRes.json().catch(() => ({}));
+          if (cartRes.ok && cartData.ok) {
+            const hasServer = (cartData.cart && cartData.cart.length) || (cartData.box && cartData.box.length);
+            if (hasServer) {
+              state.cart = cartData.cart || [];
+              state.box = sanitizeBoxList(cartData.box || []);
+              if (cartData.couponCode) state.coupon = cartData.couponCode;
+              if (cartData.pincode) state.pincode = cartData.pincode;
+              storage.set(STORAGE.cart, state.cart);
+              storage.set(STORAGE.box, state.box);
+              storage.set(STORAGE.coupon, state.coupon);
+            } else if (state.cart.length || state.box.length) {
+              pushCartToBackend();
+            }
           }
+        } catch {
+          /* fallback to local storage */
         }
-      } catch {
-        /* fallback to local storage */
       }
       validateStoredCoupon();
       if (state.coupon && !state.couponMessage) {
