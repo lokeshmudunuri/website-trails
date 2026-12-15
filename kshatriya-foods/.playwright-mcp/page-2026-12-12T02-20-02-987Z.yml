@@ -1,0 +1,988 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to the pantry" [ref=f1e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic "Store announcements" [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - generic [ref=f1e5]: FREE SHIPPING ON ORDERS ABOVE ₹1,250 ✦
+      - generic [ref=f1e6]: HANDMADE IN BHIMAVARAM SINCE 1985 ✦
+      - generic [ref=f1e7]: STONE-GROUND PODIS · SUN-DRIED VADIYALU ✦
+      - generic [ref=f1e8]: PAN-INDIA DELIVERY · 10,000+ FAMILIES ✦
+      - generic [ref=f1e9]: NO PRESERVATIVES · NO SHORTCUTS ✦
+      - generic [ref=f1e10]: FREE SHIPPING ON ORDERS ABOVE ₹1,250 ✦
+      - generic [ref=f1e11]: HANDMADE IN BHIMAVARAM SINCE 1985 ✦
+      - generic [ref=f1e12]: STONE-GROUND PODIS · SUN-DRIED VADIYALU ✦
+      - generic [ref=f1e13]: PAN-INDIA DELIVERY · 10,000+ FAMILIES ✦
+      - generic [ref=f1e14]: NO PRESERVATIVES · NO SHORTCUTS ✦
+  - banner [ref=f1e15]:
+    - generic [ref=f1e16]:
+      - link "Kshatriya Foods home" [ref=f1e17] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e18]:
+          - strong [ref=f1e19]: KSHATRIYA
+          - generic [ref=f1e20]: FOODS · BHIMAVARAM
+      - navigation "Main navigation" [ref=f1e21]:
+        - button "Shop" [ref=f1e22] [cursor=pointer]
+        - link "The Book" [ref=f1e23] [cursor=pointer]:
+          - /url: "#recipe-book"
+        - link "Our Story" [ref=f1e24] [cursor=pointer]:
+          - /url: "#story"
+        - link "Offers" [ref=f1e25] [cursor=pointer]:
+          - /url: "#offers"
+        - link "Visit" [ref=f1e26] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=f1e27]:
+        - button "Search the pantry" [ref=f1e28] [cursor=pointer]
+        - button "Open your box" [ref=f1e31] [cursor=pointer]:
+          - generic [ref=f1e34]: "0"
+        - link "Build a box" [ref=f1e35] [cursor=pointer]:
+          - /url: "#build-box"
+  - main [ref=f1e36]:
+    - region "Andhra Avakaya" [ref=f1e37]:
+      - generic [aria-hidden]: ఆవకాయ
+      - generic [ref=f1e38]:
+        - paragraph [ref=f1e39]: Bhimavaram · Since 1985
+        - generic [ref=f1e41]:
+          - paragraph [ref=f1e42]: The signature
+          - heading "Andhra Avakaya" [level=1] [ref=f1e43]: AndhraAvakaya
+          - paragraph [ref=f1e44]: ఆవకాయ
+          - paragraph [ref=f1e45]: Raw mango, hand-ground mustard and cold-pressed sesame oil — the Avakaya that made Bhimavaram famous.
+          - generic [ref=f1e46]:
+            - generic [ref=f1e47]: ₹350
+            - generic [ref=f1e48]: ₹399
+            - generic [ref=f1e49]: Save ₹49
+        - generic [ref=f1e50]:
+          - button "View the jar" [ref=f1e51] [cursor=pointer]
+          - link "Build a pantry box" [ref=f1e54] [cursor=pointer]:
+            - /url: "#build-box"
+        - generic [ref=f1e55]:
+          - button "Previous jar" [ref=f1e56] [cursor=pointer]
+          - generic [ref=f1e59]:
+            - button "Show Andhra Avakaya" [ref=f1e60] [cursor=pointer]
+            - button "Show Gongura Pickle" [ref=f1e61] [cursor=pointer]
+            - button "Show Usiri Kaya Avakaya" [ref=f1e62] [cursor=pointer]
+            - button "Show Tomato Pickle" [ref=f1e63] [cursor=pointer]
+            - button "Show Pachi Mirchi Pickle" [ref=f1e64] [cursor=pointer]
+            - button "Show Karivepaku Pickle" [ref=f1e65] [cursor=pointer]
+            - button "Show Chicken Boneless Pickle" [ref=f1e66] [cursor=pointer]
+            - button "Show Mutton Pickle" [ref=f1e67] [cursor=pointer]
+          - generic [ref=f1e68]: 01 / 08
+          - button "Next jar" [ref=f1e69] [cursor=pointer]
+        - paragraph [ref=f1e72]: Drag the table, or sit back and watch
+      - generic [ref=f1e74]:
+        - group "Rotating table of signature jars. Use the left and right arrow keys to turn the table." [ref=f1e75]:
+          - img [aria-hidden]:
+            - generic: KSHATRIYA FOODS · BHIMAVARAM · FIREWOOD · NO PRESERVATIVES · SINCE 1985 ·
+          - generic:
+            - generic: KF
+            - generic: Est. 1985
+            - generic: భీమవరం
+          - generic [ref=f1e77]:
+            - button "Andhra Avakaya" [ref=f1e78] [cursor=pointer]:
+              - generic [ref=f1e79]:
+                - img "Andhra Avakaya"
+            - button "Gongura Pickle" [ref=f1e81] [cursor=pointer]:
+              - generic [ref=f1e82]:
+                - img "Gongura Pickle"
+              - generic [ref=f1e83]: Gongura
+            - button "Usiri Kaya Avakaya" [ref=f1e84] [cursor=pointer]:
+              - generic [ref=f1e85]:
+                - img "Usiri Kaya Avakaya"
+            - button "Tomato Pickle":
+              - generic:
+                - img "Tomato Pickle"
+              - generic: Tomato
+            - button "Pachi Mirchi Pickle":
+              - generic:
+                - img "Pachi Mirchi Pickle"
+              - generic: Pachi Mirchi
+            - button "Karivepaku Pickle":
+              - generic:
+                - img "Karivepaku Pickle"
+              - generic: Karivepaku
+            - button "Chicken Boneless Pickle" [ref=f1e87] [cursor=pointer]:
+              - generic [ref=f1e88]:
+                - img "Chicken Boneless Pickle"
+              - generic [ref=f1e89]: Chicken Boneless
+            - button "Mutton Pickle" [ref=f1e90] [cursor=pointer]:
+              - generic [ref=f1e91]:
+                - img "Mutton Pickle"
+              - generic [ref=f1e92]: Mutton
+        - link [ref=f1e93] [cursor=pointer]:
+          - /url: "#build-box"
+          - generic [ref=f1e95]:
+            - strong [ref=f1e96]: Free shipping
+            - text: above ₹1,250
+        - paragraph [ref=f1e97]: Eight jars on the table.Forty in the pantry.
+    - generic [ref=f1e99]:
+      - generic [ref=f1e100]: No preservatives, ever ✦
+      - generic [ref=f1e103]: Stone-ground spices ✦
+      - generic [ref=f1e106]: Firewood slow-cooked ✦
+      - generic [ref=f1e109]: Pan-India delivery ✦
+      - generic [ref=f1e112]: Handmade since 1985 ✦
+      - generic [ref=f1e115]: Small batches only ✦
+      - generic [ref=f1e118]: No preservatives, ever ✦
+      - generic [ref=f1e121]: Stone-ground spices ✦
+      - generic [ref=f1e124]: Firewood slow-cooked ✦
+      - generic [ref=f1e127]: Pan-India delivery ✦
+      - generic [ref=f1e130]: Handmade since 1985 ✦
+      - generic [ref=f1e133]: Small batches only ✦
+    - region "Seven shelves, one kitchen." [ref=f1e136]:
+      - generic [ref=f1e137]:
+        - paragraph [ref=f1e138]: The pantry shelves
+        - heading [level=2] [ref=f1e140]:
+          - text: Seven shelves,
+          - emphasis [ref=f1e141]: one kitchen.
+        - paragraph [ref=f1e142]: Pickles, podis, masalas, sweets and vadiyalu — each shelf made the slow way, in small batches, in Bhimavaram.
+      - generic [ref=f1e143]:
+        - button "Shop Veg Pickles" [ref=f1e144] [cursor=pointer]:
+          - img "Veg Pickles" [ref=f1e145]
+          - generic [ref=f1e146]: 11 jars
+          - generic [ref=f1e150]:
+            - generic [ref=f1e151]: The everyday heroes
+            - heading "Veg Pickles" [level=3] [ref=f1e152]
+            - generic [ref=f1e153]: అవకాయ
+            - paragraph [ref=f1e154]: Mango, gongura, amla, tomato and leafy pickles made the Godavari way.
+        - button "Shop Non Veg Pickles" [ref=f1e155] [cursor=pointer]:
+          - img "Non Veg Pickles" [ref=f1e156]
+          - generic [ref=f1e157]: 6 jars
+          - generic [ref=f1e161]:
+            - generic [ref=f1e162]: Slow-cooked, deeply spiced
+            - heading "Non Veg Pickles" [level=3] [ref=f1e163]
+            - generic [ref=f1e164]: మాంసాహారం
+            - paragraph [ref=f1e165]: Chicken, mutton, prawn, fish and koramenu pickles with a firewood soul.
+        - button "Shop Podi's" [ref=f1e166] [cursor=pointer]:
+          - img "Podi's" [ref=f1e167]
+          - generic [ref=f1e168]: 6 jars
+          - generic [ref=f1e172]:
+            - generic [ref=f1e173]: Ground for hot rice
+            - heading "Podi's" [level=3] [ref=f1e174]
+            - generic [ref=f1e175]: పొడులు
+            - paragraph [ref=f1e176]: Stone-ground podis for idli, dosa, ghee rice and everything in between.
+        - button "Shop Masalas" [ref=f1e177] [cursor=pointer]:
+          - img "Masalas" [ref=f1e178]
+          - generic [ref=f1e179]: 3 jars
+          - generic [ref=f1e183]:
+            - generic [ref=f1e184]: The family blends
+            - heading "Masalas" [level=3] [ref=f1e185]
+            - generic [ref=f1e186]: మసాలాలు
+            - paragraph [ref=f1e187]: Home-ground masalas that carry the aroma of a Bhimavaram kitchen.
+        - button "Shop Traditional Sweets" [ref=f1e188] [cursor=pointer]:
+          - img "Traditional Sweets" [ref=f1e189]
+          - generic [ref=f1e190]: 6 jars
+          - generic [ref=f1e194]:
+            - generic [ref=f1e195]: Made for celebrations
+            - heading "Traditional Sweets" [level=3] [ref=f1e196]
+            - generic [ref=f1e197]: మిఠాయిలు
+            - paragraph [ref=f1e198]: Laddus, palakova and paper-thin putharekulu made in small, patient batches.
+        - button "Shop Vadiyalu" [ref=f1e199] [cursor=pointer]:
+          - img "Vadiyalu" [ref=f1e200]
+          - generic [ref=f1e201]: 4 jars
+          - generic [ref=f1e205]:
+            - generic [ref=f1e206]: Sun-dried crunch
+            - heading "Vadiyalu" [level=3] [ref=f1e207]
+            - generic [ref=f1e208]: వడియాలు
+            - paragraph [ref=f1e209]: Terrace-dried vadiyalu that turn golden the moment they hit hot oil.
+        - button "Shop Gift Boxes" [ref=f1e210] [cursor=pointer]:
+          - img "Gift Boxes" [ref=f1e211]
+          - generic [ref=f1e212]: 4 jars
+          - generic [ref=f1e216]:
+            - generic [ref=f1e217]: A taste of home, wrapped
+            - heading "Gift Boxes" [level=3] [ref=f1e218]
+            - generic [ref=f1e219]: బహుమతులు
+            - paragraph [ref=f1e220]: Curated boxes for festivals, housewarmings, weddings and corporate gifting.
+    - region "A pantry box, your way." [ref=f1e221]:
+      - text: అమ్మ
+      - generic [ref=f1e222]:
+        - paragraph [ref=f1e223]: Build your own
+        - heading [level=2] [ref=f1e225]:
+          - text: A pantry box,
+          - emphasis [ref=f1e226]: your way.
+        - paragraph [ref=f1e227]: Place up to ten jars on the tray. We pack them with care, add a handwritten note if you ask, and send the whole box home.
+      - generic [ref=f1e228]:
+        - generic [ref=f1e229]:
+          - generic [ref=f1e230]:
+            - generic:
+              - generic: Your pantry tray
+              - strong: Kshatriya Foods
+              - generic: 0 JARS
+            - generic:
+              - generic: Pick from the shelves
+              - strong: Jars land here.
+          - paragraph [ref=f1e232]: Ten jars maximum · tap a placed jar to remove
+        - generic [ref=f1e233]:
+          - tablist "Pantry shelves" [ref=f1e234]:
+            - tab "Veg Pickles" [selected] [ref=f1e235] [cursor=pointer]
+            - tab "Non Veg Pickles" [ref=f1e236] [cursor=pointer]
+            - tab "Podi's" [ref=f1e237] [cursor=pointer]
+            - tab "Masalas" [ref=f1e238] [cursor=pointer]
+            - tab "Traditional Sweets" [ref=f1e239] [cursor=pointer]
+            - tab "Vadiyalu" [ref=f1e240] [cursor=pointer]
+          - tabpanel [ref=f1e241]:
+            - generic [ref=f1e242]:
+              - generic [ref=f1e244]:
+                - heading "Andhra Avakaya" [level=4] [ref=f1e245]
+                - paragraph [ref=f1e246]:
+                  - generic [ref=f1e247]: Veg
+                  - text: · 500g
+                - generic [ref=f1e248]: ₹350 ₹399
+              - button "Add Andhra Avakaya to your pantry box" [ref=f1e249] [cursor=pointer]
+            - generic [ref=f1e252]:
+              - generic [ref=f1e254]:
+                - heading "Gongura Pickle" [level=4] [ref=f1e255]
+                - paragraph [ref=f1e256]:
+                  - generic [ref=f1e257]: Veg
+                  - text: · 250g
+                - generic [ref=f1e258]: ₹160 ₹180
+              - button "Add Gongura Pickle to your pantry box" [ref=f1e259] [cursor=pointer]
+            - generic [ref=f1e262]:
+              - generic [ref=f1e264]:
+                - heading "Usiri Kaya Avakaya" [level=4] [ref=f1e265]
+                - paragraph [ref=f1e266]:
+                  - generic [ref=f1e267]: Veg
+                  - text: · 250g
+                - generic [ref=f1e268]: ₹200 ₹250
+              - button "Add Usiri Kaya Avakaya to your pantry box" [ref=f1e269] [cursor=pointer]
+            - generic [ref=f1e272]:
+              - generic [ref=f1e274]:
+                - heading "Tomato Pickle" [level=4] [ref=f1e275]
+                - paragraph [ref=f1e276]:
+                  - generic [ref=f1e277]: Veg
+                  - text: · 250g
+                - generic [ref=f1e278]: ₹160 ₹170
+              - button "Add Tomato Pickle to your pantry box" [ref=f1e279] [cursor=pointer]
+            - generic [ref=f1e282]:
+              - generic [ref=f1e284]:
+                - heading "Pachi Mirchi Pickle" [level=4] [ref=f1e285]
+                - paragraph [ref=f1e286]:
+                  - generic [ref=f1e287]: Veg
+                  - text: · 250g
+                - generic [ref=f1e288]: ₹160 ₹170
+              - button "Add Pachi Mirchi Pickle to your pantry box" [ref=f1e289] [cursor=pointer]
+            - generic [ref=f1e292]:
+              - generic [ref=f1e294]:
+                - heading "Bellam Avakaya" [level=4] [ref=f1e295]
+                - paragraph [ref=f1e296]:
+                  - generic [ref=f1e297]: Veg
+                  - text: · 250g
+                - generic [ref=f1e298]: ₹220 ₹260
+              - button "Add Bellam Avakaya to your pantry box" [ref=f1e299] [cursor=pointer]
+            - generic [ref=f1e302]:
+              - generic [ref=f1e304]:
+                - heading "Allam (Ginger) Pickle" [level=4] [ref=f1e305]
+                - paragraph [ref=f1e306]:
+                  - generic [ref=f1e307]: Veg
+                  - text: · 250g
+                - generic [ref=f1e308]: ₹160 ₹180
+              - button "Add Allam (Ginger) Pickle to your pantry box" [ref=f1e309] [cursor=pointer]
+            - generic [ref=f1e312]:
+              - generic [ref=f1e314]:
+                - heading "Karivepaku Pickle" [level=4] [ref=f1e315]
+                - paragraph [ref=f1e316]:
+                  - generic [ref=f1e317]: Veg
+                  - text: · 250g
+                - generic [ref=f1e318]: ₹160 ₹190
+              - button "Add Karivepaku Pickle to your pantry box" [ref=f1e319] [cursor=pointer]
+            - generic [ref=f1e322]:
+              - generic [ref=f1e324]:
+                - heading "Kothimeera Pickle" [level=4] [ref=f1e325]
+                - paragraph [ref=f1e326]:
+                  - generic [ref=f1e327]: Veg
+                  - text: · 250g
+                - generic [ref=f1e328]: ₹160 ₹190
+              - button "Add Kothimeera Pickle to your pantry box" [ref=f1e329] [cursor=pointer]
+            - generic [ref=f1e332]:
+              - generic [ref=f1e334]:
+                - heading "Mixed Veg Pickle" [level=4] [ref=f1e335]
+                - paragraph [ref=f1e336]:
+                  - generic [ref=f1e337]: Veg
+                  - text: · 250g
+                - generic [ref=f1e338]: ₹160 ₹170
+              - button "Add Mixed Veg Pickle to your pantry box" [ref=f1e339] [cursor=pointer]
+            - generic [ref=f1e342]:
+              - generic [ref=f1e344]:
+                - heading "Red Chilly Pickle" [level=4] [ref=f1e345]
+                - paragraph [ref=f1e346]:
+                  - generic [ref=f1e347]: Veg
+                  - text: · 250g
+                - generic [ref=f1e348]: ₹160 ₹180
+              - button "Add Red Chilly Pickle to your pantry box" [ref=f1e349] [cursor=pointer]
+        - complementary "Your pantry box ticket" [ref=f1e352]:
+          - generic [ref=f1e353]:
+            - text: Packing slip · Bhimavaram
+            - heading "Your Pantry Box" [level=3] [ref=f1e354]
+          - paragraph [ref=f1e356]: Nothing in the box yet. Add a jar or two and we will do the rest.
+          - generic [ref=f1e357]:
+            - generic [ref=f1e358]:
+              - generic [ref=f1e359]: Box total
+              - strong [ref=f1e360]: ₹0
+            - generic [ref=f1e361]: Shipping calculated at checkout. Free above ₹1,250.
+          - button "Add the box to cart" [disabled]
+          - button "Empty the tray" [ref=f1e362] [cursor=pointer]
+    - region "A heritage of authentic taste." [ref=f1e363]:
+      - generic [ref=f1e364]:
+        - img "Stone grinding spices in the Kshatriya Foods kitchen in Bhimavaram" [ref=f1e365]
+        - generic [ref=f1e367]:
+          - paragraph [ref=f1e368]: Bhimavaram · Since 1985
+          - heading [level=2] [ref=f1e370]:
+            - text: A heritage of
+            - emphasis [ref=f1e371]: authentic taste.
+          - paragraph [ref=f1e372]: "Every great recipe has a story. Ours began in 1985, in a small kitchen in Bhimavaram, with a simple promise: food that is pure, wholesome and good for you."
+          - paragraph [ref=f1e373]: Founded by Kalidindi Srinivasa Raju garu, Kshatriya Foods grew from a beloved local restaurant into a pantry that travels across India — without ever leaving the Godavari behind.
+          - button "Read the full story" [ref=f1e374] [cursor=pointer]
+          - paragraph [ref=f1e377]: Stone-ground · Woodfire cooked · No preservatives
+      - generic "Boxes we pack for the table" [ref=f1e378]:
+        - article [ref=f1e379]:
+          - generic [ref=f1e380]:
+            - img "Rice, ghee & avakaya" [ref=f1e381]
+            - generic [ref=f1e382]: Most loved
+          - generic [ref=f1e383]:
+            - text: The everyday box
+            - heading "Rice, ghee & avakaya" [level=3] [ref=f1e384]
+            - paragraph [ref=f1e385]: Andhra Avakaya + Karivepaku Podi
+            - generic [ref=f1e386]:
+              - generic [ref=f1e387]: ₹450 ₹524
+              - button "Add Rice, ghee & avakaya to cart" [ref=f1e388] [cursor=pointer]
+        - article [ref=f1e391]:
+          - generic [ref=f1e392]:
+            - img "Chicken & gongura" [ref=f1e393]
+            - generic [ref=f1e394]: Bestseller
+          - generic [ref=f1e395]:
+            - text: The fire box
+            - heading "Chicken & gongura" [level=3] [ref=f1e396]
+            - paragraph [ref=f1e397]: Chicken Boneless + Gongura
+            - generic [ref=f1e398]:
+              - generic [ref=f1e399]: ₹429 ₹479
+              - button "Add Chicken & gongura to cart" [ref=f1e400] [cursor=pointer]
+        - article [ref=f1e403]:
+          - generic [ref=f1e404]:
+            - img "Laddus & putharekulu" [ref=f1e405]
+            - generic [ref=f1e406]: Festive
+          - generic [ref=f1e407]:
+            - text: The sweet ending
+            - heading "Laddus & putharekulu" [level=3] [ref=f1e408]
+            - paragraph [ref=f1e409]: Ravva Laddu + Dry Fruit Putharekulu
+            - generic [ref=f1e410]:
+              - generic [ref=f1e411]: ₹600 ₹709
+              - button "Add Laddus & putharekulu to cart" [ref=f1e412] [cursor=pointer]
+    - region "The jars, the kitchen, the river." [ref=f1e415]:
+      - generic [ref=f1e416]:
+        - paragraph [ref=f1e417]: Inside the pantry
+        - heading [level=2] [ref=f1e419]:
+          - text: The jars,
+          - emphasis [ref=f1e420]: the kitchen, the river.
+        - paragraph [ref=f1e421]: Hover a strip to step inside. These are the ingredients, rooms and roads that shape every jar we send.
+      - generic [ref=f1e422]:
+        - button "Open Mango & mustard" [ref=f1e423] [cursor=pointer]:
+          - img "Raw mango, hand-ground mustard and cold-pressed sesame oil." [ref=f1e424]
+          - generic [ref=f1e425]: "01"
+          - generic [ref=f1e429]:
+            - generic [ref=f1e430]: Avakaya
+            - heading "Mango & mustard" [level=3] [ref=f1e431]
+            - paragraph: Raw mango, hand-ground mustard and cold-pressed sesame oil.
+        - button "Open Gongura" [ref=f1e432] [cursor=pointer]:
+          - img "Sharp, dark and slow-cooked with garlic and dried chilli." [ref=f1e433]
+          - generic [ref=f1e434]: "02"
+          - generic [ref=f1e438]:
+            - generic [ref=f1e439]: Sorrel
+            - heading "Gongura" [level=3] [ref=f1e440]
+            - paragraph: Sharp, dark and slow-cooked with garlic and dried chilli.
+        - button "Open From the fire" [ref=f1e441] [cursor=pointer]:
+          - img "Chicken, mutton, prawn and fish, cooked until the oil turns deep." [ref=f1e442]
+          - generic [ref=f1e443]: "03"
+          - generic [ref=f1e447]:
+            - generic [ref=f1e448]: Non-veg
+            - heading "From the fire" [level=3] [ref=f1e449]
+            - paragraph: Chicken, mutton, prawn and fish, cooked until the oil turns deep.
+        - button "Open Stone-ground" [ref=f1e450] [cursor=pointer]:
+          - img "Whole spices roasted and ground slowly, never bought pre-ground." [ref=f1e451]
+          - generic [ref=f1e452]: "04"
+          - generic [ref=f1e456]:
+            - generic [ref=f1e457]: Podis
+            - heading "Stone-ground" [level=3] [ref=f1e458]
+            - paragraph: Whole spices roasted and ground slowly, never bought pre-ground.
+        - button "Open The sweet table" [ref=f1e459] [cursor=pointer]:
+          - img "Laddus, palakova and paper-thin putharekulu made in small batches." [ref=f1e460]
+          - generic [ref=f1e461]: "05"
+          - generic [ref=f1e465]:
+            - generic [ref=f1e466]: Sweets
+            - heading "The sweet table" [level=3] [ref=f1e467]
+            - paragraph: Laddus, palakova and paper-thin putharekulu made in small batches.
+        - button "Open Sun & crunch" [ref=f1e468] [cursor=pointer]:
+          - img "Terrace-dried vadiyalu that turn golden in seconds." [ref=f1e469]
+          - generic [ref=f1e470]: "06"
+          - generic [ref=f1e474]:
+            - generic [ref=f1e475]: Vadiyalu
+            - heading "Sun & crunch" [level=3] [ref=f1e476]
+            - paragraph: Terrace-dried vadiyalu that turn golden in seconds.
+        - button "Open The pickle room" [ref=f1e477] [cursor=pointer]:
+          - img "Where the jars rest, the oil settles and the flavours come together." [ref=f1e478]
+          - generic [ref=f1e479]: "07"
+          - generic [ref=f1e483]:
+            - generic [ref=f1e484]: Bhimavaram
+            - heading "The pickle room" [level=3] [ref=f1e485]
+            - paragraph: Where the jars rest, the oil settles and the flavours come together.
+        - button "Open The stone grinder" [ref=f1e486] [cursor=pointer]:
+          - img "Stone, patience and whole spices. The old way still works." [ref=f1e487]
+          - generic [ref=f1e488]: "08"
+          - generic [ref=f1e492]:
+            - generic [ref=f1e493]: Our kitchen
+            - heading "The stone grinder" [level=3] [ref=f1e494]
+            - paragraph: Stone, patience and whole spices. The old way still works.
+        - button "Open Bhimavaram" [ref=f1e495] [cursor=pointer]:
+          - img "Our home, our river, our pantry. Since 1985." [ref=f1e496]
+          - generic [ref=f1e497]: "09"
+          - generic [ref=f1e501]:
+            - generic [ref=f1e502]: Godavari
+            - heading "Bhimavaram" [level=3] [ref=f1e503]
+            - paragraph: Our home, our river, our pantry. Since 1985.
+    - region "A pantry in Tangy." [ref=f1e504]:
+      - generic [ref=f1e505]:
+        - generic [ref=f1e507]:
+          - generic [ref=f1e508]: Slow fire ✦
+          - generic [ref=f1e509]: Stone ground ✦
+          - generic [ref=f1e510]: Godavari soul ✦
+          - generic [ref=f1e511]: No preservatives ✦
+          - generic [ref=f1e512]: Handmade since 1985 ✦
+          - generic [ref=f1e513]: Small batches ✦
+          - generic [ref=f1e514]: Pan-India ✦
+          - generic [ref=f1e515]: Bhimavaram ✦
+          - generic [ref=f1e516]: Slow fire ✦
+          - generic [ref=f1e517]: Stone ground ✦
+          - generic [ref=f1e518]: Godavari soul ✦
+          - generic [ref=f1e519]: No preservatives ✦
+          - generic [ref=f1e520]: Handmade since 1985 ✦
+          - generic [ref=f1e521]: Small batches ✦
+          - generic [ref=f1e522]: Pan-India ✦
+          - generic [ref=f1e523]: Bhimavaram ✦
+        - generic [ref=f1e524]:
+          - generic [ref=f1e525]:
+            - paragraph [ref=f1e526]: Eight jars, eight moods
+            - heading "A pantry in Tangy." [level=2] [ref=f1e528]:
+              - text: A pantry in
+              - generic [ref=f1e529]: Tangy.
+          - paragraph [ref=f1e530]: Scroll down and the pantry moves sideways. Every jar has a place at the table — find yours.
+        - generic [ref=f1e531]:
+          - article [ref=f1e532]:
+            - generic [ref=f1e533]:
+              - generic [ref=f1e534]: "01"
+              - img "Andhra Avakaya"
+              - generic [ref=f1e535]: The original
+            - generic [ref=f1e536]:
+              - generic [ref=f1e537]: ఆవకాయ
+              - heading "Andhra Avakaya" [level=3] [ref=f1e538]
+              - generic [ref=f1e539]: Mango pickle · 500g
+              - generic [ref=f1e540]:
+                - generic [ref=f1e541]: ₹350 ₹399
+                - button "Add Andhra Avakaya to cart" [ref=f1e542] [cursor=pointer]
+          - article [ref=f1e545]:
+            - generic [ref=f1e546]:
+              - generic [ref=f1e547]: "02"
+              - img "Gongura Pickle"
+              - generic [ref=f1e548]: Godavari classic
+            - generic [ref=f1e549]:
+              - generic [ref=f1e550]: గోంగూర
+              - heading "Gongura" [level=3] [ref=f1e551]
+              - generic [ref=f1e552]: Sorrel pickle · 250g
+              - generic [ref=f1e553]:
+                - generic [ref=f1e554]: ₹160 ₹180
+                - button "Add Gongura Pickle to cart" [ref=f1e555] [cursor=pointer]
+          - article [ref=f1e558]:
+            - generic [ref=f1e559]:
+              - generic [ref=f1e560]: "03"
+              - img "Usiri Kaya Avakaya"
+              - generic [ref=f1e561]: Grandma style
+            - generic [ref=f1e562]:
+              - generic [ref=f1e563]: ఉసిరి కాయ
+              - heading "Usiri Kaya Avakaya" [level=3] [ref=f1e564]
+              - generic [ref=f1e565]: Amla pickle · 250g
+              - generic [ref=f1e566]:
+                - generic [ref=f1e567]: ₹200 ₹250
+                - button "Add Usiri Kaya Avakaya to cart" [ref=f1e568] [cursor=pointer]
+          - article [ref=f1e571]:
+            - generic [ref=f1e572]:
+              - generic [ref=f1e573]: "04"
+              - img "Tomato Pickle"
+              - generic [ref=f1e574]: Kitchen staple
+            - generic [ref=f1e575]:
+              - generic [ref=f1e576]: టమాటా పచ్చడి
+              - heading "Tomato" [level=3] [ref=f1e577]
+              - generic [ref=f1e578]: Tomato pickle · 250g
+              - generic [ref=f1e579]:
+                - generic [ref=f1e580]: ₹160 ₹170
+                - button "Add Tomato Pickle to cart" [ref=f1e581] [cursor=pointer]
+          - article [ref=f1e584]:
+            - generic [ref=f1e585]:
+              - generic [ref=f1e586]: "05"
+              - img "Pachi Mirchi Pickle"
+              - generic [ref=f1e587]: Fiery
+            - generic [ref=f1e588]:
+              - generic [ref=f1e589]: పచ్చి మిర్చి
+              - heading "Pachi Mirchi" [level=3] [ref=f1e590]
+              - generic [ref=f1e591]: Green chilli pickle · 250g
+              - generic [ref=f1e592]:
+                - generic [ref=f1e593]: ₹160 ₹170
+                - button "Add Pachi Mirchi Pickle to cart" [ref=f1e594] [cursor=pointer]
+          - article [ref=f1e597]:
+            - generic [ref=f1e598]:
+              - generic [ref=f1e599]: "06"
+              - img "Chicken Boneless Pickle"
+              - generic [ref=f1e600]: Bestseller
+            - generic [ref=f1e601]:
+              - generic [ref=f1e602]: చికెన్ పచ్చడి
+              - heading "Chicken Boneless" [level=3] [ref=f1e603]
+              - generic [ref=f1e604]: Chicken pickle · 250g
+              - generic [ref=f1e605]:
+                - generic [ref=f1e606]: ₹269 ₹299
+                - button "Add Chicken Boneless Pickle to cart" [ref=f1e607] [cursor=pointer]
+          - article [ref=f1e610]:
+            - generic [ref=f1e611]:
+              - generic [ref=f1e612]: "07"
+              - img "Mutton Pickle"
+              - generic [ref=f1e613]: Celebration jar
+            - generic [ref=f1e614]:
+              - generic [ref=f1e615]: మటన్ పచ్చడి
+              - heading "Mutton" [level=3] [ref=f1e616]
+              - generic [ref=f1e617]: Mutton pickle · 500g
+              - generic [ref=f1e618]:
+                - generic [ref=f1e619]: ₹799 ₹899
+                - button "Add Mutton Pickle to cart" [ref=f1e620] [cursor=pointer]
+          - article [ref=f1e623]:
+            - generic [ref=f1e624]:
+              - generic [ref=f1e625]: "08"
+              - img "Prawns Pickle"
+              - generic [ref=f1e626]: Coastal heat
+            - generic [ref=f1e627]:
+              - generic [ref=f1e628]: రొయ్యల పచ్చడి
+              - heading "Prawns" [level=3] [ref=f1e629]
+              - generic [ref=f1e630]: Prawn pickle · 250g
+              - generic [ref=f1e631]:
+                - generic [ref=f1e632]: ₹350 ₹420
+                - button "Add Prawns Pickle to cart" [ref=f1e633] [cursor=pointer]
+        - generic [ref=f1e636]:
+          - generic [ref=f1e637]: 01 / 08
+          - generic [ref=f1e641]: Scroll to explore
+    - region "Offers from the kitchen." [ref=f1e643]:
+      - generic [ref=f1e644]:
+        - paragraph [ref=f1e645]: Good reasons to fill a box
+        - heading [level=2] [ref=f1e647]:
+          - text: Offers from
+          - emphasis [ref=f1e648]: the kitchen.
+        - paragraph [ref=f1e649]: A first-order welcome, free shipping and a little something for the celebration table. Copy the code and use it at checkout.
+      - generic [ref=f1e650]:
+        - button "Previous offer" [ref=f1e651] [cursor=pointer]
+        - generic [ref=f1e655]:
+          - article [ref=f1e656]:
+            - generic [ref=f1e657]:
+              - paragraph [ref=f1e658]: First order
+              - generic [ref=f1e660]: 10% off
+              - heading "The welcome jar" [level=3] [ref=f1e661]
+              - paragraph [ref=f1e662]: Start with any jar, podi or sweet. Use WELCOME10 at checkout and we will take 10% off your first order.
+              - generic [ref=f1e663]:
+                - button "WELCOME10 Copy" [ref=f1e664] [cursor=pointer]:
+                  - text: WELCOME10
+                  - generic [ref=f1e665]: Copy
+                - generic [ref=f1e666]: Max ₹200 off · orders above ₹599
+              - button "Shop the pantry" [ref=f1e667] [cursor=pointer]
+            - generic [ref=f1e670]:
+              - img "The welcome jar" [ref=f1e671]
+              - generic [ref=f1e672]: WELCOME10at checkout
+          - article [ref=f1e674]:
+            - generic [ref=f1e675]:
+              - paragraph [ref=f1e676]: Pan-India shipping
+              - generic [ref=f1e678]: Free shipping
+              - heading "A little further for free" [level=3] [ref=f1e679]
+              - paragraph [ref=f1e680]: Orders above ₹1,250 ship free, anywhere in India. Below that, use FREESHIP and we will cover the courier.
+              - generic [ref=f1e681]:
+                - button "FREESHIP Copy" [ref=f1e682] [cursor=pointer]:
+                  - text: FREESHIP
+                  - generic [ref=f1e683]: Copy
+                - generic [ref=f1e684]: Min. order ₹499 · one use per order
+              - button "Fill your box" [ref=f1e685] [cursor=pointer]
+            - generic [ref=f1e688]:
+              - img "A little further for free" [ref=f1e689]
+              - generic [ref=f1e690]: FREESHIPat checkout
+          - article [ref=f1e692]:
+            - generic [ref=f1e693]:
+              - paragraph [ref=f1e694]: Festive gifting
+              - generic [ref=f1e696]: 15% off
+              - heading "The celebration box" [level=3] [ref=f1e697]
+              - paragraph [ref=f1e698]: Our gift boxes, made for weddings, housewarmings and festivals. Use FESTIVE15 on any box over ₹999.
+              - generic [ref=f1e699]:
+                - button "FESTIVE15 Copy" [ref=f1e700] [cursor=pointer]:
+                  - text: FESTIVE15
+                  - generic [ref=f1e701]: Copy
+                - generic [ref=f1e702]: Gift boxes only · max ₹400 off
+              - button "See gift boxes" [ref=f1e703] [cursor=pointer]
+            - generic [ref=f1e706]:
+              - img "The celebration box" [ref=f1e707]
+              - generic [ref=f1e708]: FESTIVE15at checkout
+          - article [ref=f1e710]:
+            - generic [ref=f1e711]:
+              - paragraph [ref=f1e712]: Bhimavaram only
+              - generic [ref=f1e714]: 15-min delivery
+              - heading "From our kitchen, in minutes" [level=3] [ref=f1e715]
+              - paragraph [ref=f1e716]: Hot rice bowls, biryanis, curries and fresh jars delivered across Bhimavaram. Order before 8:30 PM.
+              - generic [ref=f1e717]:
+                - button "LOCAL Copy" [ref=f1e718] [cursor=pointer]:
+                  - text: LOCAL
+                  - generic [ref=f1e719]: Copy
+                - generic [ref=f1e720]: Bhimavaram · 534201–534204
+              - button "Call the kitchen" [ref=f1e721] [cursor=pointer]
+            - generic [ref=f1e724]:
+              - img "From our kitchen, in minutes" [ref=f1e725]
+              - generic [ref=f1e726]: LOCALat checkout
+        - button "Next offer" [ref=f1e728] [cursor=pointer]
+        - generic [ref=f1e731]:
+          - 'button "Show offer 1: The welcome jar" [ref=f1e732] [cursor=pointer]'
+          - 'button "Show offer 2: A little further for free" [ref=f1e733] [cursor=pointer]'
+          - 'button "Show offer 3: The celebration box" [ref=f1e734] [cursor=pointer]'
+          - 'button "Show offer 4: From our kitchen, in minutes" [ref=f1e735] [cursor=pointer]'
+    - region "The Recipe Book." [ref=f1e736]:
+      - generic [ref=f1e737]:
+        - generic [ref=f1e738]:
+          - generic [ref=f1e739]:
+            - paragraph [ref=f1e740]: The pantry, bound
+            - heading [level=2] [ref=f1e742]:
+              - text: The Recipe
+              - emphasis [ref=f1e743]: Book.
+          - paragraph [ref=f1e744]: Forty years of Godavari recipes, gathered in one book. Scroll to turn the pages — every product is a recipe we still cook.
+        - generic [ref=f1e746]:
+          - generic [ref=f1e750]:
+            - generic [ref=f1e751]: Kshatriya Foods · Bhimavaram
+            - heading [level=3] [ref=f1e753]:
+              - text: TheRecipe
+              - emphasis [ref=f1e756]: Book
+            - generic [ref=f1e757]: వంట పుస్తకం
+            - paragraph [ref=f1e758]: Forty years of Godavari recipes, gathered in one book. Turn the pages, or jump to a chapter below.
+            - generic [ref=f1e759]:
+              - generic [ref=f1e760]: Scroll to turn · Est. 1985
+              - strong [ref=f1e761]: 40 jars
+          - generic [ref=f1e764]:
+            - generic [ref=f1e765]: Bhimavaram · Since 1985
+            - heading "Open the book. Take your time." [level=3] [ref=f1e766]: Open the book.Take your time.
+            - paragraph [ref=f1e768]: Seven chapters, one family kitchen and 40 jars. Scroll to turn a page, or jump to any chapter — every product is a recipe we still cook.
+            - generic [ref=f1e769]:
+              - generic [ref=f1e770]:
+                - strong [ref=f1e771]: "6"
+                - generic [ref=f1e772]: Chapters
+              - generic [ref=f1e773]:
+                - strong [ref=f1e774]: "40"
+                - generic [ref=f1e775]: Jars
+              - generic [ref=f1e776]:
+                - strong [ref=f1e777]: "1985"
+                - generic [ref=f1e778]: Since
+              - generic [ref=f1e779]:
+                - strong [ref=f1e780]: "0"
+                - generic [ref=f1e781]: Preservatives
+            - button "Start with mango & veg" [ref=f1e782] [cursor=pointer]
+        - tablist "Recipe book chapters" [ref=f1e785]:
+          - tab "Cover" [selected] [ref=f1e786] [cursor=pointer]
+          - tab "Mango & Veg" [ref=f1e787] [cursor=pointer]
+          - tab "From the Fire" [ref=f1e788] [cursor=pointer]
+          - tab "Podi & Masala" [ref=f1e789] [cursor=pointer]
+          - tab "The Sweet Table" [ref=f1e790] [cursor=pointer]
+          - tab "Sun & Crunch" [ref=f1e791] [cursor=pointer]
+          - tab "Boxed & Ready" [ref=f1e792] [cursor=pointer]
+        - generic [ref=f1e793]:
+          - generic [ref=f1e794]: Cover · The pantry
+          - generic [ref=f1e795]: 01 / 14
+    - region "Drag the line. The old way is still the way." [ref=f1e796]:
+      - generic [ref=f1e798]:
+        - generic [ref=f1e799]: Stone-ground spices ✦ Firewood kitchens ✦ No shortcuts ✦ Bhimavaram, 1985 ✦ Small batches ✦
+        - generic [ref=f1e800]: Stone-ground spices ✦ Firewood kitchens ✦ No shortcuts ✦ Bhimavaram, 1985 ✦ Small batches ✦
+      - generic [ref=f1e801]:
+        - img "The Kshatriya Foods table, laden with pickles, podis and rice" [ref=f1e802]
+        - img "A stone grinder in the Kshatriya Foods kitchen" [ref=f1e804]
+        - generic:
+          - generic: Then
+          - strong: The stone
+          - generic: Whole spices, ground slowly by hand
+        - generic:
+          - generic: Now
+          - strong: The table
+          - generic: The same recipes, still made in small batches
+        - slider "Drag to compare the old kitchen with the table" [ref=f1e805]
+        - generic [ref=f1e811]:
+          - paragraph [ref=f1e812]: Fire & stone
+          - strong [ref=f1e814]: Drag the line. The old way is still the way.
+          - link "Read our story" [ref=f1e815] [cursor=pointer]:
+            - /url: "#story"
+    - region "The week, served with pickle." [ref=f1e818]:
+      - generic [ref=f1e819]:
+        - generic [ref=f1e820]:
+          - generic [ref=f1e821]:
+            - paragraph [ref=f1e822]: A jar for every day
+            - heading "The week, served with pickle." [level=2] [ref=f1e824]: The week,served with pickle.
+          - paragraph [ref=f1e825]: Monday needs Avakaya. Friday needs vadiyalu. Scroll the table and find the jar your day is asking for.
+        - generic [ref=f1e827]:
+          - generic [ref=f1e828]:
+            - button "Open Mango Mondays" [ref=f1e829] [cursor=pointer]:
+              - generic [ref=f1e831]:
+                - generic [ref=f1e832]: MONDAY
+                - heading "Mango Mondays" [level=3] [ref=f1e833]
+                - text: Avakaya · ghee rice · papad
+                - generic [ref=f1e834]: Explore the jar
+            - button "Open Gongura Evenings" [ref=f1e837] [cursor=pointer]:
+              - generic [ref=f1e839]:
+                - generic [ref=f1e840]: WEDNESDAY
+                - heading "Gongura Evenings" [level=3] [ref=f1e841]
+                - text: Gongura · hot rice · rasam
+                - generic [ref=f1e842]: Explore the jar
+            - button "Open Podi Mornings" [ref=f1e845] [cursor=pointer]:
+              - generic [ref=f1e847]:
+                - generic [ref=f1e848]: EVERY MORNING
+                - heading "Podi Mornings" [level=3] [ref=f1e849]
+                - text: Idli · dosa · ghee podi
+                - generic [ref=f1e850]: Explore the jar
+            - button "Open Sweet Sundays" [ref=f1e853] [cursor=pointer]:
+              - generic [ref=f1e855]:
+                - generic [ref=f1e856]: SUNDAY
+                - heading "Sweet Sundays" [level=3] [ref=f1e857]
+                - text: Laddus · putharekulu · filter coffee
+                - generic [ref=f1e858]: Explore the jar
+            - button "Open Vadiyalu Evenings" [ref=f1e861] [cursor=pointer]:
+              - generic [ref=f1e863]:
+                - generic [ref=f1e864]: FRIDAY
+                - heading "Vadiyalu Evenings" [level=3] [ref=f1e865]
+                - text: Fry · drain · repeat
+                - generic [ref=f1e866]: Explore the jar
+            - button "Open The Festive Table" [ref=f1e869] [cursor=pointer]:
+              - generic [ref=f1e871]:
+                - generic [ref=f1e872]: FESTIVAL
+                - heading "The Festive Table" [level=3] [ref=f1e873]
+                - text: Boxes · ribbons · handwritten notes
+                - generic [ref=f1e874]: Explore the jar
+          - generic [ref=f1e877]:
+            - generic [ref=f1e880]:
+              - generic [ref=f1e881]: MONDAY
+              - heading [level=3] [ref=f1e882]: Mango Mondays
+              - text: Avakaya · ghee rice · papad
+              - generic [ref=f1e883]: Explore the jar
+            - generic [ref=f1e888]:
+              - generic [ref=f1e889]: WEDNESDAY
+              - heading [level=3] [ref=f1e890]: Gongura Evenings
+              - text: Gongura · hot rice · rasam
+              - generic [ref=f1e891]: Explore the jar
+            - generic [ref=f1e896]:
+              - generic [ref=f1e897]: EVERY MORNING
+              - heading [level=3] [ref=f1e898]: Podi Mornings
+              - text: Idli · dosa · ghee podi
+              - generic [ref=f1e899]: Explore the jar
+            - generic [ref=f1e904]:
+              - generic [ref=f1e905]: SUNDAY
+              - heading [level=3] [ref=f1e906]: Sweet Sundays
+              - text: Laddus · putharekulu · filter coffee
+              - generic [ref=f1e907]: Explore the jar
+            - generic [ref=f1e912]:
+              - generic [ref=f1e913]: FRIDAY
+              - heading [level=3] [ref=f1e914]: Vadiyalu Evenings
+              - text: Fry · drain · repeat
+              - generic [ref=f1e915]: Explore the jar
+            - generic [ref=f1e920]:
+              - generic [ref=f1e921]: FESTIVAL
+              - heading [level=3] [ref=f1e922]: The Festive Table
+              - text: Boxes · ribbons · handwritten notes
+              - generic [ref=f1e923]: Explore the jar
+    - region "A hundred boxes, one family kitchen." [ref=f1e926]:
+      - generic [ref=f1e927]:
+        - generic [ref=f1e928]:
+          - paragraph [ref=f1e929]: Weddings · Festivals · Corporate
+          - heading [level=2] [ref=f1e931]:
+            - text: A hundred boxes,
+            - emphasis [ref=f1e932]: one family kitchen.
+          - paragraph [ref=f1e933]: Tell us the occasion and the number of boxes. We will call you within one working day with a custom plan, tasting notes and a quote.
+          - generic [ref=f1e934]:
+            - generic [ref=f1e935]:
+              - generic [ref=f1e936]: Occasion
+              - generic [ref=f1e937]:
+                - button "Wedding" [pressed] [ref=f1e938] [cursor=pointer]
+                - button "Housewarming" [ref=f1e939] [cursor=pointer]
+                - button "Festive gifting" [ref=f1e940] [cursor=pointer]
+                - button "Corporate" [ref=f1e941] [cursor=pointer]
+                - button "Sankranti" [ref=f1e942] [cursor=pointer]
+                - button "Other" [ref=f1e943] [cursor=pointer]
+            - generic [ref=f1e944]:
+              - generic [ref=f1e945]: When is it needed?
+              - generic [ref=f1e946]:
+                - button "Sat, 19 Dec" [pressed] [ref=f1e947] [cursor=pointer]
+                - button "Sat, 26 Dec" [ref=f1e948] [cursor=pointer]
+                - button "Sat, 2 Jan" [ref=f1e949] [cursor=pointer]
+                - button "Flexible" [ref=f1e950] [cursor=pointer]
+            - generic [ref=f1e951]:
+              - generic [ref=f1e952]:
+                - generic [ref=f1e953]: Number of boxes
+                - generic [ref=f1e954]:
+                  - button "Fewer boxes" [ref=f1e955] [cursor=pointer]
+                  - spinbutton "Number of boxes" [ref=f1e957]: "10"
+                  - button "More boxes" [ref=f1e958] [cursor=pointer]
+              - generic [ref=f1e961]:
+                - generic [ref=f1e962]: Approx. starting value
+                - strong [ref=f1e963]: ₹9,990
+                - text: Final quote after we talk
+            - generic [ref=f1e964]:
+              - generic [ref=f1e965]:
+                - generic [ref=f1e966]: Your name
+                - textbox "Your name" [ref=f1e967]:
+                  - /placeholder: Name
+              - generic [ref=f1e968]:
+                - generic [ref=f1e969]: Mobile
+                - textbox "Mobile" [ref=f1e970]:
+                  - /placeholder: +91 98765 43210
+              - generic [ref=f1e971]:
+                - generic [ref=f1e972]:
+                  - text: Pincode
+                  - emphasis [ref=f1e973]: optional
+                - textbox "Pincode optional" [ref=f1e974]:
+                  - /placeholder: "534204"
+              - generic [ref=f1e975]:
+                - generic [ref=f1e976]:
+                  - text: Notes
+                  - emphasis [ref=f1e977]: optional
+                - textbox "Notes optional" [ref=f1e978]:
+                  - /placeholder: Corporate logos, handwritten notes…
+            - button "Send the enquiry" [ref=f1e979] [cursor=pointer]
+            - paragraph [ref=f1e982]:
+              - text: Prefer to talk? Call
+              - link "+91 88533 36669" [ref=f1e983] [cursor=pointer]:
+                - /url: tel:+918853336669
+              - text: . We answer Monday–Saturday, 9–7.
+        - generic [ref=f1e986]:
+          - generic [ref=f1e987]:
+            - generic [ref=f1e988]: Enquiry slip · KF
+            - generic [ref=f1e989]: Bhimavaram
+          - generic [ref=f1e990]:
+            - generic [ref=f1e991]:
+              - term [ref=f1e992]: Occasion
+              - definition [ref=f1e993]: Wedding
+            - generic [ref=f1e994]:
+              - term [ref=f1e995]: Date
+              - definition [ref=f1e996]: Sat, 19 Dec, 2026
+            - generic [ref=f1e997]:
+              - term [ref=f1e998]: Boxes
+              - definition [ref=f1e999]: "10"
+            - generic [ref=f1e1000]:
+              - term [ref=f1e1001]: Starting estimate
+              - definition [ref=f1e1002]: ₹9,990
+          - paragraph [ref=f1e1003]: Prices are indicative. We will confirm the box, packing and delivery before anything is charged.
+    - region "Before you open a jar." [ref=f1e1004]:
+      - generic [ref=f1e1005]:
+        - generic [ref=f1e1006]:
+          - paragraph [ref=f1e1007]: Good questions
+          - heading [level=2] [ref=f1e1009]:
+            - text: Before you
+            - emphasis [ref=f1e1010]: open a jar.
+          - paragraph [ref=f1e1011]: Shelf life, shipping, bulk orders and the things people ask us on the phone every week.
+          - link "Ask on WhatsApp" [ref=f1e1012] [cursor=pointer]:
+            - /url: https://wa.me/918853336669
+        - generic [ref=f1e1015]:
+          - generic [ref=f1e1016]:
+            - button "Where do you deliver?" [ref=f1e1017] [cursor=pointer]
+            - region:
+              - paragraph [ref=f1e1022]: We deliver hot food instantly across Bhimavaram. Pickles, podis, masalas, sweets and vadiyalu ship pan-India by courier. Enter your pincode at checkout and we will confirm the delivery window.
+          - generic [ref=f1e1023]:
+            - button "How long do the pickles last?" [ref=f1e1024] [cursor=pointer]
+            - region:
+              - paragraph [ref=f1e1029]: Unopened jars last up to 12 months in a cool, dry place. Once opened, refrigerate and use a dry spoon. Non-veg pickles should be refrigerated and consumed within 3 months of opening.
+          - generic [ref=f1e1030]:
+            - button "Do you use preservatives or artificial colours?" [ref=f1e1031] [cursor=pointer]
+            - region:
+              - paragraph [ref=f1e1036]: No. We use salt, cold-pressed sesame oil, mustard and whole spices — the same way our family has preserved food for generations. There are no artificial preservatives or colours.
+          - generic [ref=f1e1037]:
+            - button "How do I place a bulk or festive order?" [ref=f1e1038] [cursor=pointer]
+            - region:
+              - paragraph [ref=f1e1043]: Use the festive order form on this page or call +91 88533 36669. We make custom boxes for weddings, housewarmings, corporate gifting and festivals, with handwritten notes on request.
+          - generic [ref=f1e1044]:
+            - button "What payment methods do you accept?" [ref=f1e1045] [cursor=pointer]
+            - region:
+              - paragraph [ref=f1e1050]: UPI, Visa, Mastercard and Razorpay. For now, our redesigned storefront records your order request and our team confirms payment and dispatch on call or WhatsApp.
+          - generic [ref=f1e1051]:
+            - button "What is your returns policy?" [ref=f1e1052] [cursor=pointer]
+            - region:
+              - paragraph [ref=f1e1057]: Because these are food products, opened jars cannot be returned. If a jar arrives damaged or leaking, call us within 24 hours with a photo and we will replace it or refund you.
+    - region "Find us in Bhimavaram." [ref=f1e1058]:
+      - generic [ref=f1e1059]:
+        - generic [ref=f1e1060]:
+          - paragraph [ref=f1e1061]: Come home to the kitchen
+          - heading [level=2] [ref=f1e1063]:
+            - text: Find us in
+            - emphasis [ref=f1e1064]: Bhimavaram.
+          - paragraph [ref=f1e1065]: Near Dhanukondamma Temple, opposite Kalyana Mandapam, China Amiram. The pickle room is open, the coffee is on, and there is usually something hot coming off the fire.
+          - generic [ref=f1e1066]:
+            - paragraph [ref=f1e1067]: Kshatriya Foods
+            - paragraph [ref=f1e1068]: Near Dhanukondamma TempleOpposite Kalyana Mandapam, China AmiramBhimavaram, Andhra Pradesh 534204India
+          - generic [ref=f1e1069]:
+            - link "+91 88533 36669" [ref=f1e1070] [cursor=pointer]:
+              - /url: tel:+918853336669
+            - link "WhatsApp the kitchen" [ref=f1e1073] [cursor=pointer]:
+              - /url: https://wa.me/918853336669
+            - generic [ref=f1e1076]: Mon–Sat 9:00 AM – 7:00 PM · Sun 10:00 AM – 2:00 PM
+          - generic [ref=f1e1080]:
+            - link "Get directions" [ref=f1e1081] [cursor=pointer]:
+              - /url: https://www.google.com/maps/search/?api=1&query=Kshatriya+Foods+Bhimavaram
+            - link "Call us" [ref=f1e1084] [cursor=pointer]:
+              - /url: tel:+918853336669
+        - generic [ref=f1e1085]:
+          - img "Bhimavaram, home of Kshatriya Foods" [ref=f1e1086]
+          - generic [ref=f1e1087]:
+            - strong [ref=f1e1091]: Kshatriya Foods
+            - generic [ref=f1e1092]: China Amiram · Bhimavaram
+          - paragraph [ref=f1e1093]: The Godavari deltaAndhra Pradesh · 534204
+  - contentinfo [ref=f1e1094]:
+    - generic [ref=f1e1095]:
+      - generic [ref=f1e1096]:
+        - img "Kshatriya Foods Bhimavaram" [ref=f1e1097]
+        - paragraph [ref=f1e1098]: Authentic Andhra taste, over firewood. Handcrafted in Bhimavaram, Andhra Pradesh — pickles, podis, masalas, sweets and vadiyalu since 1985.
+        - generic "Kshatriya Foods on social media" [ref=f1e1099]:
+          - link "Instagram" [ref=f1e1100] [cursor=pointer]:
+            - /url: https://www.instagram.com/kshatriya_foods_bhimavaram/
+          - link "Facebook" [ref=f1e1103] [cursor=pointer]:
+            - /url: https://www.facebook.com/share/1BPmgVs34Z/
+          - link "YouTube" [ref=f1e1106] [cursor=pointer]:
+            - /url: https://www.youtube.com/@kshatriyafoodsbhimavaram9
+          - link "WhatsApp" [ref=f1e1109] [cursor=pointer]:
+            - /url: https://wa.me/918853336669
+      - navigation "Shop links" [ref=f1e1112]:
+        - heading "The pantry" [level=3] [ref=f1e1113]
+        - button "Shop all jars" [ref=f1e1114] [cursor=pointer]
+        - button "Veg pickles" [ref=f1e1115] [cursor=pointer]
+        - button "Non-veg pickles" [ref=f1e1116] [cursor=pointer]
+        - button "Podis" [ref=f1e1117] [cursor=pointer]
+        - button "Sweets" [ref=f1e1118] [cursor=pointer]
+        - button "Gift boxes" [ref=f1e1119] [cursor=pointer]
+      - navigation "Kshatriya Foods links" [ref=f1e1120]:
+        - heading "Know us" [level=3] [ref=f1e1121]
+        - link "Our story" [ref=f1e1122] [cursor=pointer]:
+          - /url: "#story"
+        - link "The recipe book" [ref=f1e1123] [cursor=pointer]:
+          - /url: "#recipe-book"
+        - link "Build a box" [ref=f1e1124] [cursor=pointer]:
+          - /url: "#build-box"
+        - link "Offers" [ref=f1e1125] [cursor=pointer]:
+          - /url: "#offers"
+        - link "FAQs" [ref=f1e1126] [cursor=pointer]:
+          - /url: "#faqs"
+        - link "Visit the kitchen" [ref=f1e1127] [cursor=pointer]:
+          - /url: "#contact"
+      - generic [ref=f1e1128]:
+        - heading "From the kitchen" [level=3] [ref=f1e1129]
+        - paragraph [ref=f1e1130]: Recipes, new jars and festive offers. One letter a month, written by the family — never a bot.
+        - generic [ref=f1e1131]:
+          - textbox "Your email address" [ref=f1e1132]
+          - button "Subscribe to the newsletter" [ref=f1e1133] [cursor=pointer]
+        - paragraph [ref=f1e1136]: No spam. Unsubscribe anytime.
+        - generic "Payment methods" [ref=f1e1137]:
+          - generic [ref=f1e1138]: UPI
+          - generic [ref=f1e1139]: VISA
+          - generic [ref=f1e1140]: MASTERCARD
+          - generic [ref=f1e1141]: RAZORPAY
+          - generic [ref=f1e1142]: COD
+    - generic [ref=f1e1143]:
+      - generic [ref=f1e1144]:
+        - button "Shipping & delivery" [ref=f1e1145] [cursor=pointer]
+        - button "Returns & refunds" [ref=f1e1146] [cursor=pointer]
+        - button "Terms of service" [ref=f1e1147] [cursor=pointer]
+        - link "Directions" [ref=f1e1148] [cursor=pointer]:
+          - /url: https://www.google.com/maps/search/?api=1&query=Kshatriya+Foods+Bhimavaram
+      - generic [ref=f1e1149]: © 2026 Kshatriya Foods, Bhimavaram. All rights reserved.
+      - generic [ref=f1e1150]: Made with firewood & patience
+  - status

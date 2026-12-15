@@ -1,0 +1,28 @@
+node_modules
+npm-debug.log*
+.git
+.gitignore
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# Build-time only: pristine originals + the pipelines that regenerate assets.
+assets-src
+tools
+.playwright-mcp
+
+# Runtime JSON written by the server — never bake customer data into an image.
+data/store
+
+# Brand originals that nothing references any more (the -96 / -192 / -296
+# derivatives below are what the page actually loads). Kept in the repository
+# for future artwork work, excluded from the deploy artifact.
+public/assets/brand/logo-mark.png
+public/assets/brand/logo-lockup.png
+public/assets/brand/ornament-left.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+README.md

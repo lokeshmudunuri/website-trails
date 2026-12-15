@@ -1,0 +1,35 @@
+# Local/staging run of the storefront.
+#
+#   SITE_URL=https://staging.example.com docker compose up --build
+#
+# On a single VPS this is usually preceded by Caddy or nginx terminating TLS and
+# proxying to 127.0.0.1:3000. Keep that proxy on the same host so the
+# X-Forwarded-Proto header (and therefore HSTS) is trustworthy.
+
+services:
+  storefront:
+    build: .
+    image: kshatriya-foods:local
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      # Absolute origin used for canonical/OpenGraph tags, robots.txt and sitemap.xml.
+      SITE_URL: ${SITE_URL:-}
+      PORT: "3000"
+    volumes:
+      # Order, enquiry and subscriber JSON must outlive the container.
+      - store-data:/app/data/store
+    healthcheck:
+      test:
+        - CMD
+        - node
+        - -e
+        - "fetch('http://127.0.0.1:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+
+volumes:
+  store-data:

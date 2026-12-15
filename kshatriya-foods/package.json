@@ -1,0 +1,26 @@
+{
+  "name": "kshatriya-foods-bhimavaram",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Premium storefront for Kshatriya Foods, Bhimavaram — authentic Andhra pickles, podis, masalas, sweets and vadiyalu since 1985.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check public/js/app.js",
+    "build:images": "node tools/build-images.mjs",
+    "build:fonts": "node tools/build-fonts.mjs",
+    "build:assets": "npm run build:images && npm run build:fonts"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "kshatriya-foods",
+    "andhra-pickles",
+    "bhimavaram",
+    "storefront",
+    "ecommerce"
+  ],
+  "license": "UNLICENSED"
+}
