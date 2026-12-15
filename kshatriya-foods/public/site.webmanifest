@@ -12,7 +12,7 @@
   "categories": ["food", "shopping"],
   "icons": [
     {
-      "src": "/assets/brand/logo-mark-192.png",
+      "src": "/assets/brand/logo-mark.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"

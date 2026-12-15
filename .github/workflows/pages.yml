@@ -70,6 +70,22 @@ jobs:
               .replaceAll("url(\x27/fonts/", `url(\x27${base}/fonts/`);
             fs.writeFileSync(cssPath, css);
 
+            const fontsCssPath = path.join(outDir, "css", "fonts.css");
+            if (fs.existsSync(fontsCssPath)) {
+              let fontsCss = fs.readFileSync(fontsCssPath, "utf8");
+              fontsCss = fontsCss.replaceAll("url(\"/fonts/", `url("${base}/fonts/`);
+              fs.writeFileSync(fontsCssPath, fontsCss);
+            }
+
+            const manifestPath = path.join(outDir, "site.webmanifest");
+            if (fs.existsSync(manifestPath)) {
+              let manifest = fs.readFileSync(manifestPath, "utf8");
+              manifest = manifest
+                .replaceAll("\"/assets/", `"${base}/assets/`)
+                .replaceAll("\"/\"", `"${base}/"`);
+              fs.writeFileSync(manifestPath, manifest);
+            }
+
             const jsPath = path.join(outDir, "js", "app.js");
             let js = fs.readFileSync(jsPath, "utf8");
             js = js
