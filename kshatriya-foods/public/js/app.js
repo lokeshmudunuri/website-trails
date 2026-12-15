@@ -2698,6 +2698,30 @@
         }),
       });
       const data = await response.json().catch(() => ({}));
+      if (response.status === 404 || response.status === 405) {
+        const local = couponByCode(code);
+        if (!local) throw new Error("That coupon code is not valid.");
+        const subtotal = cartSubtotal();
+        if (subtotal < local.minSubtotal) {
+          throw new Error(`${local.code} needs an order of at least ₹${local.minSubtotal}.`);
+        }
+        if (local.giftOnly && giftBoxSubtotal() === 0) {
+          throw new Error(`${local.code} is valid on gift boxes only.`);
+        }
+        state.coupon = local.code;
+        state.couponMessage = `${local.label} applied. ${local.note || ""}`.trim();
+        saveCart();
+        const cartInput = $("#couponInput");
+        if (cartInput && document.activeElement !== cartInput) cartInput.value = state.coupon;
+        const checkoutInput = $("#coCoupon");
+        if (checkoutInput && document.activeElement !== checkoutInput) {
+          checkoutInput.value = state.coupon;
+        }
+        syncCartUI();
+        renderCheckout();
+        toast(state.couponMessage);
+        return true;
+      }
       if (!response.ok || !data.ok) {
         throw new Error(data.error || "That coupon is not valid on this box.");
       }

@@ -1,0 +1,84 @@
+name: Deploy storefront to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Build static site
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}
+        run: |
+          node -e '
+            const fs = require("fs");
+            const path = require("path");
+            const base = process.env.BASE_PATH.replace(/\/$/, "");
+            const outDir = path.resolve("_site");
+            fs.rmSync(outDir, { recursive: true, force: true });
+            fs.cpSync(path.resolve("kshatriya-foods/public"), outDir, { recursive: true });
+            fs.mkdirSync(path.join(outDir, "api"), { recursive: true });
+            fs.writeFileSync(path.join(outDir, ".nojekyll"), "");
+
+            const { content } = require("./kshatriya-foods/data/catalog");
+            const contentJson = JSON.stringify({ ok: true, ...content })
+              .replaceAll("\"/assets/", `"${base}/assets/`);
+            fs.writeFileSync(path.join(outDir, "api", "content.json"), contentJson);
+
+            const htmlPath = path.join(outDir, "index.html");
+            let html = fs.readFileSync(htmlPath, "utf8");
+            html = html
+              .replaceAll("href=\"/", `href="${base}/`)
+              .replaceAll("src=\"/", `src="${base}/`)
+              .replaceAll("content=\"/", `content="${base}/`);
+            fs.writeFileSync(htmlPath, html);
+
+            const cssPath = path.join(outDir, "css", "styles.css");
+            let css = fs.readFileSync(cssPath, "utf8");
+            css = css.replaceAll("url(/assets/", `url(${base}/assets/`)
+              .replaceAll("url(\"/assets/", `url("${base}/assets/`)
+              .replaceAll("url(\x27/assets/", `url(\x27${base}/assets/`);
+            fs.writeFileSync(cssPath, css);
+
+            const jsPath = path.join(outDir, "js", "app.js");
+            let js = fs.readFileSync(jsPath, "utf8");
+            js = js
+              .replaceAll("\"/api/content\"", `"${base}/api/content.json"`)
+              .replaceAll("\"/assets/", `"${base}/assets/`);
+            fs.writeFileSync(jsPath, js);
+          '
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
